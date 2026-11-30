@@ -1,0 +1,11 @@
+campo,etichetta,tipo,obbligo,si applica a,vocabolario o regola
+id,identificativo,identificativo-univoco,sì,tutti,OGG-00 oppure TXT-00
+titolo,titolo proprio o attribuito,stringa,sì,tutti,proprio o attribuito per l'identificazione del contenuto delloggetto o del testo
+autore,autore o ambito,stringa,no,tutti,forma normalizzata del nome autore o attribuzione respons. secondo regole VIAF
+anno,anno di produzione,intero,sì,tutti,numero intero di quattro cifre
+datazione,datazione testuale,stringa,no,tutti,anche come secolo
+luogo,Luogo di produzione,stringa,no,tutti,"forma normalizzata, standard è GeoNames"
+tipologia,tipologia o genere,vocabolario,sì,tutti,
+soggetti,soggettazione,vocabolario,sì,tutti,Nuovo soggettario BNCF- Thesaurus
+materia,supporto,vocabolario,no,oggetti,
+testo,testo pieno,stringa,no,testi,
