@@ -1,0 +1,35 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+@prefix owl: <http://www.w3.org/2002/07/owl#>
+@prefix dcterms: <http://purl.org/dc/terms/>
+@prefix dc: <http://purl.org/dc/elements/1.1/>
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/>
+@prefix lrmoo: <https://iflatstandards.info/ns/lrmoo#>
+@prefix src: <hhtps://scrinium.example.org/ontologia#>
+@prefix res: <https://scrinium.example.org/id/>
+
+res:TXT-0002 a lrmoo:F2_Expression ;
+    rdfs:label "Rerum vulgarium fragmenta, 1"@it ;
+    crm:P1_is_identified_by res:TXT-0002-id ;
+    crm:P102_has_title res:TXT-0002-titolo ;
+    crm:P2_has_type res:tipo-lirica,
+        res:forma-sonetto ;
+    lrmoo:R17i_was_created_by res:TXT-0002-creazione ;
+    crm:P129_is_about res:soggetto-amore,
+        res:soggetto-pentimento,
+        res:soggetto-tempo ;
+    crm:P104_is_subject_to res:diritto-pubblico-dominio ;
+    crm:P3_has_note "Sonetto proemiale del Canzoniere: il poeta si rivolge ai lettori e giudica il proprio giovanile errore."@it ;
+    crm:P72_has_language <http://id.loc.gov/vocabulary/iso639-2/ita> ;
+    crm:P190_has_symbolic_content "Voi ch'ascoltate in rime sparse il suono\ndi quei sospiri ond'io nudriva 'l core\nin sul mio primo giovenile errore\nquand'era in parte altr'uom da quel ch'i' sono,\n\ndel vario stile in ch'io piango et ragiono\nfra le vane speranze e 'l van dolore,\nove sia chi per prova intenda amore,\nspero trovar pietà, nonché perdono.\n\nMa ben veggio or sì come al popol tutto\nfavola fui gran tempo, onde sovente\ndi me medesmo meco mi vergogno;\n\net del mio vaneggiar vergogna è 'l frutto,\ne 'l pentersi, e 'l conoscer chiaramente\nche quanto piace al mondo è breve sogno."@it ;
+    scr:stessoContesto res:OGG-0002 .
+
+res:TXT-0002-creazione a lrmoo:F28_Expression_Creation ;
+lrmoo:R17_created res:TXT-0002 ;
+lrmoo:R19_created_a_realisation_of res:TXT-0002-opera ;
+crm:P14_carried_out_by res:attore-francesco-petrarca ;
+crm:P4_has_time-span res:TXT-0002-tempo ;
+crm:P7_took_place_at res:luogo-arezzo .
+
+res:attore-francesco-petrarca a crm:E21_Person ;
+rdfs:label "Francesco Petrarca"@it .
+owl: sameAs <http://viaf.org/viaf/39382430> ;
