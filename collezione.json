@@ -1,0 +1,44 @@
+{ 
+"id": "OGG-0001",
+"titolo": "xx",
+"tipologia": "Strumento scientifico",
+"anno": 1560,
+"luogo": "Venezia",
+"soggetti": ["astronomia", "navigazione"]
+}
+
+{
+"id": "OGG-0002",
+"titolo": "yy",
+"tipologia": "Strumento scientifico",
+"anno": 1560,
+"luogo": "Venezia",
+"soggetti": ["astronomia", "navigazione"]
+}
+
+{
+"id": "OGG-0003",
+"titolo": "zz",
+"tipologia": "Strumento scientifico",
+"anno": 1560,
+"luogo": "Venezia",
+"soggetti": ["astronomia", "navigazione"]
+}
+
+{
+"id": "OGG-0004",
+"titolo": "aa",
+"tipologia": "Strumento scientifico",
+"anno": 1560,
+"luogo": "Venezia",
+"soggetti": ["astronomia", "navigazione"]
+}
+
+{
+"id": "OGG-0005",
+"titolo": "bb",
+"tipologia": "Strumento scientifico",
+"anno": 1560,
+"luogo": "Venezia",
+"soggetti": ["astronomia", "navigazione"]
+}
